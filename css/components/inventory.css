@@ -1,0 +1,42 @@
+/* Inventory */
+
+.inventory {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+    margin: 0 2rem;
+    padding: 0.8rem 0;
+
+    border-top: 0.0625rem solid var(--color-gold);
+}
+
+/* Ticket icon */
+
+.ticket-icon {
+    width: 1.8rem;
+    height: 1.8rem;
+    color: var(--color-ticket);
+    flex-shrink: 0;
+}
+
+/* Inventory text */
+
+.inventory-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.inventory h3 {
+    font-family: var(--font-ui);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-inventory);
+}
+
+#inventory-items {
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+    color: var(--color-gray);
+}

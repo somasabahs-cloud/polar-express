@@ -1,0 +1,93 @@
+/* Choices */
+
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+
+    width: 100%;
+    max-width: 32rem;
+    margin: auto auto 0;
+    flex-shrink: 0;
+}
+
+/* Red button */
+
+.choice-button {
+    width: 100%;
+    padding: 0.7rem 1rem;
+
+    background: linear-gradient(
+        135deg,
+        #852b39,
+        #49131d
+    );
+
+    color: var(--color-cream);
+    border: 0.2rem double var(--color-gold);
+    border-radius: 0.3rem;
+
+    font-family: var(--font-body);
+    font-size: 1.15rem;
+    font-weight: 600;
+
+    box-shadow: 0 0.3rem 0.8rem #00000025;
+    transition: 0.3s;
+}
+
+/* Green button */
+
+.choice-button:nth-child(even) {
+    background: linear-gradient(
+        135deg,
+        #326348,
+        #10291f
+    );
+}
+
+/* Hover */
+
+.choice-button:hover {
+    background: var(--color-red-hover);
+    box-shadow: 0 0 1rem #c3a36c80;
+    transform: translateY(-0.1rem);
+}
+
+.choice-button:nth-child(even):hover {
+    background: var(--color-green-hover);
+}
+
+/* Restart button */
+
+.restart-button {
+    display: block;
+    margin: 0.5rem auto 1rem;
+    padding: 0.4rem 1.5rem;
+
+    background: transparent;
+    color: var(--color-red);
+
+    border: 0.0625rem solid var(--color-gold);
+    border-radius: 0.25rem;
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+
+    transition: 0.3s;
+}
+
+.restart-button:hover {
+    background: var(--color-red);
+    color: var(--color-cream);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .choice-button,
+    .restart-button {
+        transition: none;
+    }
+
+    .choice-button:hover {
+        transform: none;
+    }
+}

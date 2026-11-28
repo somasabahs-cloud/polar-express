@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Polar Express - A Midnight Nightmare</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="christmas-decorations" aria-hidden="true">
+        <img class="garland" src="images/garland.png" alt="">
+        <img class="decoration-left" src="images/christmas-left.png" alt="">
+        <img class="decoration-right" src="images/christmas-right.png" alt="">
+    </div>
+
+    <div class="snow" aria-hidden="true"></div>
+
+    <header class="game-header">
+        <p class="eyebrow">A Magical Christmas Adventure</p>
+        <h1>The Polar Express</h1>
+        <p class="subtitle">A Midnight Nightmare</p>
+    </header>
+
+    <main class="game-container">
+
+        <div class="game-info">
+            <span id="chapter">Chapter 1</span>
+            <span id="time">11:59 PM</span>
+        </div>
+
+        <div class="scene">
+            <img id="scene-image" src="images/christmas-eve.jpg" alt="Christmas Eve">
+        </div>
+
+        <section class="story-container" aria-live="polite">
+            <h2 id="scene-title"></h2>
+            <p id="story-text"></p>
+            <div id="choices"></div>
+        </section>
+
+        <section class="inventory">
+
+            <svg class="ticket-icon" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+
+                <path d="M4 8V5h16v3a4 4 0 0 0 0 8v3H4v-3a4 4 0 0 0 0-8Z"/>
+                <path d="M13 5v2m0 4v2m0 4v2"/>
+
+            </svg>
+
+            <div class="inventory-content">
+                <h3>Your inventory</h3>
+                <p id="inventory-items">Empty</p>
+            </div>
+
+        </section>
+
+        <button id="restart-button" class="restart-button">
+            Restart journey
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Do you still believe?</p>
+        <p>The magic is only a train ride away.</p>
+        <p class="copyright">Inspired by The Polar Express (2004)</p>
+    </footer>
+
+</body>
+</html>

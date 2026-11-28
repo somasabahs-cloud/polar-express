@@ -1,0 +1,25 @@
+/* Footer */
+
+footer {
+    position: relative;
+    text-align: center;
+    padding: 0.6rem;
+
+    color: var(--color-light-gold);
+}
+
+footer p:first-child {
+    font-size: 1.2rem;
+    font-style: italic;
+    letter-spacing: 0.1rem;
+}
+
+footer p {
+    font-size: 0.8rem;
+}
+
+.copyright {
+    font-family: var(--font-ui);
+    font-size: 0.6rem;
+    opacity: 0.7;
+}

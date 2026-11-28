@@ -1,0 +1,49 @@
+:root {
+
+    /* Colors */
+    --color-bg: #10291f;
+    --color-cream: #fff5e0;
+    --color-white: #fffaf0;
+
+    --color-red: #641e29;
+    --color-red-hover: #852b39;
+
+    --color-green: #193d2d;
+    --color-green-hover: #326348;
+
+    --color-gold: #c3a36c;
+    --color-light-gold: #f2dfb4;
+
+    --color-text: #38271f;
+    --color-gray: #606060;
+    --color-ticket: #a67c2e;
+    --color-inventory: #961c2c;
+
+    /* Fonts */
+    --font-heading: "Cinzel", serif;
+    --font-body: "Cormorant Garamond", serif;
+    --font-ui: "Nunito Sans", sans-serif;
+
+    /* Font sizes */
+    --font-small: 0.75rem;
+    --font-base: 1rem;
+    --font-medium: 1.25rem;
+    --font-large: 1.5rem;
+    --font-xl: 2rem;
+    --font-title: 4.5rem;
+
+    /* Spacing */
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+
+    /* Border radius */
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+
+    /* Shadows */
+    --shadow-sm: 0 0.3rem 0.8rem #00000025;
+    --shadow-lg: 0 1.5rem 5rem #00000070;
+}

@@ -1,0 +1,55 @@
+/* Header */
+
+.game-header {
+    position: relative;
+    text-align: center;
+    padding: 1.5rem 1rem 1rem;
+}
+
+/* Small heading */
+
+.eyebrow {
+    font-family: var(--font-heading);
+    font-size: 0.65rem;
+    color: var(--color-light-gold);
+
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+    margin-bottom: 0.4rem;
+}
+
+/* Main title */
+
+.game-header h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 3.5rem);
+    font-weight: 600;
+
+    color: var(--color-light-gold);
+    letter-spacing: 0.2rem;
+
+    text-shadow:
+        0 0.1rem 0 #80603a,
+        0 0 1.5rem #c3a36c70,
+        0 0.3rem 1rem #00000080;
+}
+
+/* Subtitle */
+
+.subtitle {
+    font-size: 1.4rem;
+    font-style: italic;
+    color: var(--color-light-gold);
+    letter-spacing: 0.15rem;
+}
+
+/* Golden decoration */
+
+.game-header::after {
+    content: "✦ ───── ❅ ───── ✦";
+    display: block;
+
+    color: var(--color-gold);
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+}

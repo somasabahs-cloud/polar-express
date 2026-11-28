@@ -1,0 +1,48 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    background-image:
+        linear-gradient(#10291f45, #10291f90),
+        url("../images/christmas-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    font-family: var(--font-heading);
+}
+
+p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font-family: var(--font-body);
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 0.2rem solid var(--color-gold);
+    outline-offset: 0.25rem;
+}
+
+@media (max-width: 40rem) {
+    body {
+        background-attachment: scroll;
+    }
+}
