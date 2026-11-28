@@ -12,12 +12,6 @@ window.addEventListener("load", function () {
     let beingWatched = false;
 
 
-    // Audio
-
-    let voice = new Audio();
-    voice.volume = 0.8;
-
-
     // Elements
 
     const image = document.getElementById("scene-image");
@@ -101,7 +95,6 @@ Strangely, your name is already written on the ticket.`,
             time: "12:00 AM",
             title: "A Magical Christmas Journey",
             image: "images/hot-chocolate.jpg",
-            audio: "audio/girl-warning.mp3",
 
             text: `Inside the train, golden Christmas lights reflect against the polished wooden walls. Children sing while waiters serve hot chocolate.
 
@@ -744,22 +737,6 @@ The train has not forgotten you.`,
         time.textContent = scene.time;
 
         story.scrollTop = 0;
-
-
-        // Play audio
-
-        voice.pause();
-
-        if (scene.audio) {
-
-            voice.src = scene.audio;
-            voice.currentTime = 0;
-
-            voice.play().catch(function (error) {
-                console.log(error);
-            });
-
-        }
 
 
         // Remove item
